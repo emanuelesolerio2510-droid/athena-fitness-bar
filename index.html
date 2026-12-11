@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Athena 2.0 Fitness Bar — San Martino Buon Albergo (VR)</title>
+<meta name="description" content="Il bar dentro la Palestra Athena 2.0: smoothie, caffè proteico, merende fit e pasti completi, anche d'asporto. Via Guaina 1, San Martino Buon Albergo (Verona).">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="icon" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<meta property="og:title" content="Athena 2.0 Fitness Bar">
+<meta property="og:description" content="Energia, gusto e praticità prima e dopo l'allenamento. Dentro la Palestra Athena 2.0, San Martino Buon Albergo (VR).">
+<meta property="og:image" content="img/sala.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#menu">Vai al menu</a>
+
+<header class="topbar" id="top">
+  <a class="brand" href="#top" aria-label="Athena 2.0 Fitness Bar, torna in alto">
+    <img src="img/logo.png" alt="" width="40" height="40">
+    <span>Athena 2.0 <b>Fitness Bar</b></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Sezioni">
+    <a href="#menu">Menu</a>
+    <a href="locale.html">Il locale</a>
+    <a href="#ordina">Come ordinare</a>
+    <a href="#dove">Dove siamo</a>
+  </nav>
+  <div class="head-actions">
+    <a class="btn btn-dark btn-icon js-tel" href="tel:+390455542716" aria-label="Chiama il Fitness Bar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.3 0 .7-.2 1z"/></svg></a>
+    <a class="btn btn-yellow btn-sm js-dm" href="https://www.instagram.com/athena_fitnessbar/" target="_blank" rel="noopener">Ordina in DM</a>
+  </div>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Apri il menu di navigazione"><span></span></button>
+</header>
+
+<main>
+
+<!-- ============================ HERO ============================ -->
+<section class="hero">
+  <div class="hero-photo" role="img" aria-label="La sala del Fitness Bar con le sedie gialle e nere davanti alle vetrate"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <h1>Energia e gusto,<br><span>niente scuse.</span></h1>
+      <p class="lead">Smoothie, caffè proteico, merende fit e pasti completi: prima o dopo l'allenamento, a pranzo o da portare via.</p>
+      <div class="hero-cta">
+        <a class="btn btn-yellow js-dm" href="https://www.instagram.com/athena_fitnessbar/" target="_blank" rel="noopener">Ordina in DM</a>
+        <a class="btn btn-ghost" href="#menu">Scopri il menu</a>
+      </div>
+      <p class="open-now" id="openNow" aria-live="polite"><span class="dot"></span><span id="openNowText">Controllo gli orari…</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CONSIGLIATI ============================ -->
+<section class="section" id="consigliati">
+  <div class="wrap">
+    <h2 class="sec-title">Che cosa prendo?</h2>
+    <div class="combos" id="combos"></div>
+  </div>
+</section>
+
+<!-- ============================ MENU ============================ -->
+<section class="section section-line" id="menu">
+  <div class="wrap">
+    <h2 class="sec-title">Il menu</h2>
+  </div>
+  <div class="filters-bar" id="filtersBar">
+    <div class="wrap">
+      <div class="bar-row">
+        <div class="chips" id="chips" role="group" aria-label="Filtra il menu"></div>
+        <div class="view-toggle" id="viewToggle" role="group" aria-label="Vista del menu">
+          <button type="button" data-v="cards" aria-pressed="true">Schede</button>
+          <button type="button" data-v="list" aria-pressed="false">Lista</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap" id="menuRoot"></div>
+  <div class="wrap">
+    <p class="note">I valori nutrizionali, dove indicati, sono valori indicativi dichiarati dal locale; il trattino significa dato non ancora disponibile. Per ingredienti, allergeni e disponibilità del giorno chiedi al banco.</p>
+  </div>
+</section>
+
+<!-- ============================ ORDINA ============================ -->
+<section class="section" id="ordina">
+  <div class="wrap">
+    <h2 class="sec-title">Come ordinare</h2>
+    <div class="steps">
+      <article class="step">
+        <span class="n">1</span>
+        <h3>Al banco</h3>
+        <p>Vieni al Fitness Bar e ordina direttamente. Passa quando vuoi negli orari di apertura.</p>
+      </article>
+      <article class="step">
+        <span class="n">2</span>
+        <h3>Scrivici in DM</h3>
+        <p>Mandaci un messaggio su Instagram con cosa vuoi e a che ora passi.</p>
+        <a class="btn btn-yellow btn-sm js-dm" href="https://www.instagram.com/athena_fitnessbar/" target="_blank" rel="noopener">Ordina in DM</a>
+      </article>
+      <article class="step">
+        <span class="n">3</span>
+        <h3>Chiama</h3>
+        <p>Preferisci la voce? Telefonaci per ordinare o chiedere cosa c'è oggi.</p>
+        <a class="btn btn-yellow btn-sm js-tel" href="tel:+390455542716">Chiama +39 045 554 2716</a>
+      </article>
+    </div>
+    <div class="takeaway">
+      <img src="img/bowl-riso-asporto.jpg" alt="Bowl di riso con pollo marinato e verdure in contenitore da asporto" loading="lazy" width="824" height="548">
+      <div>
+        <h3>Anche d'asporto</h3>
+        <p>Bowl e piatti del pranzo si possono portare via: scrivici o chiamaci prima, così li trovi pronti.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ DOVE ============================ -->
+<section class="section" id="dove">
+  <div class="wrap">
+    <h2 class="sec-title">Dove siamo</h2>
+    <div class="where">
+      <div class="where-info">
+        <div class="info-block">
+          <h3>Indirizzo</h3>
+          <p>Palestra Athena 2.0<br>Via Guaina, 1<br>San Martino Buon Albergo (VR)</p>
+          <a class="btn btn-yellow btn-sm" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Via+Guaina+1+San+Martino+Buon+Albergo+VR">Indicazioni stradali</a>
+        </div>
+        <div class="info-block">
+          <h3>Orari</h3>
+          <table class="hours" id="hoursTable"></table>
+          <p class="mini">Orari come da profilo Instagram. Chiedici conferma per festivi e aperture straordinarie.</p>
+        </div>
+        <div class="info-block">
+          <h3>Contatti</h3>
+          <p><a class="link js-tel" href="tel:+390455542716">+39 045 554 2716</a></p>
+          <p><a class="link" target="_blank" rel="noopener" href="https://www.instagram.com/athena_fitnessbar/">@athena_fitnessbar</a> <span class="mini">(il bar)</span></p>
+          <p><a class="link" target="_blank" rel="noopener" href="https://www.instagram.com/athena2.0new/">@athena2.0new</a> <span class="mini">(la palestra)</span></p>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Mappa: Via Guaina 1, San Martino Buon Albergo" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Via+Guaina+1,+San+Martino+Buon+Albergo+VR&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="img/logo.png" alt="" width="56" height="56">
+    <p><b>Athena 2.0 Fitness Bar</b><br>Via Guaina, 1 · San Martino Buon Albergo (VR) · <a class="js-tel" href="tel:+390455542716">+39 045 554 2716</a></p>
+    <p class="mini">Versione dimostrativa: foto provvisorie, prezzi e alcuni dettagli da confermare con il gestore.</p>
+  </div>
+</footer>
+
+<!-- Barra azioni fissa su smartphone -->
+<div class="dock" role="group" aria-label="Azioni rapide">
+  <a class="btn btn-yellow js-dm" href="https://www.instagram.com/athena_fitnessbar/" target="_blank" rel="noopener">Ordina in DM</a>
+  <a class="btn btn-dark js-tel" href="tel:+390455542716">Chiama</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="Chiudi">×</button>
+  <img id="lbImg" alt="">
+</dialog>
+
+<script src="js/menu-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Il locale — Athena 2.0 Fitness Bar</title>
+<meta name="description" content="Il bar dentro la Palestra Athena 2.0: smoothie, caffè proteico, merende fit e pasti completi, anche d'asporto. Via Guaina 1, San Martino Buon Albergo (Verona).">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="icon" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<meta property="og:title" content="Athena 2.0 Fitness Bar">
+<meta property="og:description" content="Energia, gusto e praticità prima e dopo l'allenamento. Dentro la Palestra Athena 2.0, San Martino Buon Albergo (VR).">
+<meta property="og:image" content="img/sala.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#locale">Vai al contenuto</a>
+
+<header class="topbar" id="top">
+  <a class="brand" href="index.html" aria-label="Athena 2.0 Fitness Bar, torna alla home">
+    <img src="img/logo.png" alt="" width="40" height="40">
+    <span>Athena 2.0 <b>Fitness Bar</b></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Sezioni">
+    <a href="index.html#menu">Menu</a>
+    <a href="locale.html" aria-current="page">Il locale</a>
+    <a href="index.html#ordina">Come ordinare</a>
+    <a href="index.html#dove">Dove siamo</a>
+  </nav>
+  <div class="head-actions">
+    <a class="btn btn-dark btn-icon js-tel" href="tel:+390455542716" aria-label="Chiama il Fitness Bar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.3 0 .7-.2 1z"/></svg></a>
+    <a class="btn btn-yellow btn-sm js-dm" href="https://www.instagram.com/athena_fitnessbar/" target="_blank" rel="noopener">Ordina in DM</a>
+  </div>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Apri il menu di navigazione"><span></span></button>
+</header>
+
+<main>
+
+<section class="section page-first" id="locale">
+  <div class="wrap">
+    <h1 class="sec-title">Il locale</h1>
+    <p class="sec-sub">Il bar è dentro la palestra: un posto dove fermarti dopo l'allenamento, fare pausa pranzo o prendere qualcosa al volo.</p>
+    <div class="gallery" id="gallery"></div>
+    <ul class="points">
+      <li><b>Bancone e scaffali</b> con barrette, integratori e bevande</li>
+      <li><b>Sala con tavoli</b> e grandi vetrate sulla luce del giorno</li>
+      <li><b>Dentro la palestra</b>: nessun giro in più dopo l'allenamento</li>
+    </ul>
+    <div class="page-cta">
+      <a class="btn btn-yellow js-dm" href="https://www.instagram.com/athena_fitnessbar/" target="_blank" rel="noopener">Ordina in DM</a>
+      <a class="btn btn-ghost" href="index.html#menu">Scopri il menu</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="img/logo.png" alt="" width="56" height="56">
+    <p><b>Athena 2.0 Fitness Bar</b><br>Via Guaina, 1 · San Martino Buon Albergo (VR) · <a class="js-tel" href="tel:+390455542716">+39 045 554 2716</a></p>
+    <p class="mini">Versione dimostrativa: foto provvisorie, prezzi e alcuni dettagli da confermare con il gestore.</p>
+  </div>
+</footer>
+
+<!-- Barra azioni fissa su smartphone -->
+<div class="dock" role="group" aria-label="Azioni rapide">
+  <a class="btn btn-yellow js-dm" href="https://www.instagram.com/athena_fitnessbar/" target="_blank" rel="noopener">Ordina in DM</a>
+  <a class="btn btn-dark js-tel" href="tel:+390455542716">Chiama</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="Chiudi">×</button>
+  <img id="lbImg" alt="">
+</dialog>
+
+<script src="js/menu-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
