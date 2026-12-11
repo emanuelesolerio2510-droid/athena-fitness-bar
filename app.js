@@ -206,8 +206,8 @@
     try { localStorage.setItem("athenaView", v); } catch (e) {}
   }
   viewBtns.forEach(function (b) { b.addEventListener("click", function () { setView(b.dataset.v); }); });
-  var saved = "cards";
-  try { saved = localStorage.getItem("athenaView") === "list" ? "list" : "cards"; } catch (e) {}
+  var saved = "list";
+  try { saved = localStorage.getItem("athenaView") === "cards" ? "cards" : "list"; } catch (e) {}
   setView(saved);
 
   /* ---------- Combinazioni consigliate ---------- */
