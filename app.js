@@ -102,7 +102,7 @@
       wrap.appendChild(b);
     } else {
       var ph = el("div", "ph");
-      var logo = el("img"); logo.src = "img/logo.png"; logo.alt = "";
+      var logo = el("img"); logo.src = "logo.png"; logo.alt = "";
       ph.appendChild(logo);
       ph.appendChild(el("span", null, "Foto in arrivo"));
       wrap.appendChild(ph);

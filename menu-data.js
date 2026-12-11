@@ -12,7 +12,7 @@
                  Quando c'è almeno un valore compare la dicitura
                  "valori indicativi dichiarati dal locale".
    - Prezzo:     prezzo: "4,50 €"      (oppure null = "Chiedi al banco")
-   - Foto:       foto: "img/nome-file.jpg"  (metti il file nella cartella img/)
+   - Foto:       foto: "nome-file.jpg"  (metti il file nella cartella img/)
                  Usa foto ORIZZONTALI in proporzione 3:2 (es. 1200 x 800):
                  così tutte le schede restano identiche.
                  foto: null = segnaposto nero/giallo "Foto in arrivo"
@@ -84,7 +84,7 @@ window.ATHENA = {
       novita: true,
       descrizione: "Con whey isolate WHY Sport gusto caffè. Pochi grassi e zuccheri, lattosio molto ridotto: ideale post-workout.",
       tags: ["post"],
-      foto: "img/caffe-proteico.jpg", // FOTO PROVVISORIA
+      foto: "caffe-proteico.jpg", // FOTO PROVVISORIA
       kcal: null, porzione: null, proteine: null, carboidrati: null, grassi: null,
       prezzo: null,
     },
@@ -94,7 +94,7 @@ window.ATHENA = {
       nome: "Smoothie ai frutti rossi",
       descrizione: "Smoothie fresco, servito in bicchiere da asporto. Ingredienti da confermare.",
       tags: ["post", "merenda"],
-      foto: "img/smoothie.jpg",
+      foto: "smoothie.jpg",
       kcal: null, porzione: null, proteine: null, carboidrati: null, grassi: null,
       prezzo: null,
     },
@@ -106,7 +106,7 @@ window.ATHENA = {
       nome: "Pancake",
       descrizione: "Con nocciole, semi di zucca, mirtilli rossi secchi e topping dorato.",
       tags: ["merenda", "post"],
-      foto: "img/pancake.jpg",
+      foto: "pancake.jpg",
       kcal: null, porzione: null, proteine: null, carboidrati: null, grassi: null,
       prezzo: null,
     },
@@ -116,7 +116,7 @@ window.ATHENA = {
       nome: "Cheesecake fit ai frutti di bosco",
       descrizione: "La cheesecake in versione fit, coperta di frutti di bosco.",
       tags: ["merenda"],
-      foto: "img/cheesecake.jpg", // FOTO PROVVISORIA
+      foto: "cheesecake.jpg", // FOTO PROVVISORIA
       kcal: "160–190", porzione: "a fetta", proteine: null, carboidrati: null, grassi: null,
       prezzo: null,
     },
@@ -126,7 +126,7 @@ window.ATHENA = {
       nome: "Yogurt bowl energetica",
       descrizione: "Yogurt con banana, frutti di bosco, cereali e topping ai frutti rossi.",
       tags: ["merenda", "post"],
-      foto: "img/yogurt-bowl.jpg", // FOTO PROVVISORIA
+      foto: "yogurt-bowl.jpg", // FOTO PROVVISORIA
       kcal: "180–210", porzione: "a porzione", proteine: null, carboidrati: null, grassi: null,
       prezzo: null,
     },
@@ -136,7 +136,7 @@ window.ATHENA = {
       nome: "Bowl fit cacao e noci",
       descrizione: "Bowl al cacao con banana e noci.",
       tags: ["merenda"],
-      foto: "img/bowl-cacao-noci.jpg", // FOTO PROVVISORIA
+      foto: "bowl-cacao-noci.jpg", // FOTO PROVVISORIA
       kcal: "230–250", porzione: "a porzione", proteine: null, carboidrati: null, grassi: null,
       prezzo: null,
     },
@@ -149,7 +149,7 @@ window.ATHENA = {
       descrizione: "Riso basmati, pollo marinato, verdure di stagione e glassa di soia.",
       tags: ["pranzo", "post"],
       asporto: true,
-      foto: "img/bowl-riso.jpg",
+      foto: "bowl-riso.jpg",
       kcal: null, porzione: null, proteine: null, carboidrati: null, grassi: null,
       prezzo: null,
     },
@@ -159,7 +159,7 @@ window.ATHENA = {
       nome: "Caesar salad",
       descrizione: "Insalata, pollo marinato, pomodorini, scaglie di grana e salsa caesar.",
       tags: ["pranzo"],
-      foto: "img/caesar.jpg",
+      foto: "caesar.jpg",
       kcal: null, porzione: null, proteine: null, carboidrati: null, grassi: null,
       prezzo: null,
     },
@@ -169,7 +169,7 @@ window.ATHENA = {
       nome: "Piadina patatosa",
       descrizione: "Piadina con pollo marinato, patate bollite, insalata e salsa caesar.",
       tags: ["pranzo"],
-      foto: "img/piadina.jpg",
+      foto: "piadina.jpg",
       kcal: null, porzione: null, proteine: null, carboidrati: null, grassi: null,
       prezzo: null,
     },
@@ -225,7 +225,7 @@ window.ATHENA = {
 
   /* ------------------- GALLERIA (pagina "Il locale") ------------------- */
   galleria: [
-    { src: "img/bancone.jpg", alt: "Il bancone nero del Fitness Bar con espositori e scaffali" },
-    { src: "img/sala.jpg",    alt: "La sala con i tavoli e le sedie gialle e nere davanti alle vetrate" },
+    { src: "bancone.jpg", alt: "Il bancone nero del Fitness Bar con espositori e scaffali" },
+    { src: "sala.jpg",    alt: "La sala con i tavoli e le sedie gialle e nere davanti alle vetrate" },
   ],
 };
